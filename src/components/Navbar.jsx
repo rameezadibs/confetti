@@ -1,15 +1,20 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, ArrowUpRight } from 'lucide-react';
+import { Menu, X, ArrowUpRight, ChevronDown } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 import Logo from './Logo';
 
 export default function Navbar({ onOpenPlanModal }) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [servicesDropdownOpen, setServicesDropdownOpen] = useState(false);
+  const [mobileServicesExpanded, setMobileServicesExpanded] = useState(false);
   const location = useLocation();
 
   const isAboutPage = location.pathname === '/about';
+  const isServicesActive = location.pathname.startsWith('/services');
+  const isBlogActive = location.pathname.startsWith('/blog') || location.pathname.startsWith('/blogs');
+  const isContactActive = location.pathname === '/contact';
 
   useEffect(() => {
     const handleScroll = () => {
@@ -23,12 +28,26 @@ export default function Navbar({ onOpenPlanModal }) {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  // Close menus on route change
+  useEffect(() => {
+    setMobileMenuOpen(false);
+    setServicesDropdownOpen(false);
+  }, [location.pathname]);
+
+  const serviceItems = [
+    { name: '01 Exhibition Stands', path: '/services/exhibition-stands-dubai' },
+    { name: '02 Corporate Galas', path: '/services/corporate-galas-dubai' },
+    { name: '03 Product Launches', path: '/services/product-launches-dubai' },
+    { name: '04 Corporate Conferences', path: '/services/corporate-conferences-dubai' },
+    { name: '05 Brand Activations', path: '/services/brand-activations-dubai' },
+  ];
+
   const navLinks = [
     { name: 'Home', path: '/', isRoute: true },
     { name: 'About', path: '/about', isRoute: true },
-    { name: 'Services', path: '/#services', isRoute: false },
-    { name: 'Process', path: '/#process', isRoute: false },
-    { name: 'Contact', path: '#contact', isAction: true },
+    { name: 'Services', path: '/services', isRoute: true, hasDropdown: true },
+    { name: 'Blogs', path: '/blog', isRoute: true },
+    { name: 'Contact', path: '/contact', isRoute: true },
   ];
 
   return (
@@ -58,7 +77,11 @@ export default function Navbar({ onOpenPlanModal }) {
           {/* Center / Right Desktop Navigation */}
           <nav className="hidden md:flex items-center space-x-8">
             {navLinks.map((link) => {
-              const isActive = (link.name === 'About' && isAboutPage) || (link.name === 'Home' && !isAboutPage && !location.hash);
+              const isActive = (link.name === 'About' && isAboutPage) || 
+                               (link.name === 'Services' && isServicesActive) || 
+                               (link.name === 'Blogs' && isBlogActive) || 
+                               (link.name === 'Contact' && isContactActive) || 
+                               (link.name === 'Home' && !isAboutPage && !isServicesActive && !isBlogActive && !isContactActive && !location.hash);
 
               if (link.isAction) {
                 return (
@@ -70,6 +93,60 @@ export default function Navbar({ onOpenPlanModal }) {
                     {link.name}
                     <span className="absolute bottom-0 left-0 w-0 h-[1.5px] bg-terracotta transition-all duration-300 ease-out group-hover:w-full" />
                   </button>
+                );
+              }
+
+              if (link.hasDropdown) {
+                return (
+                  <div
+                    key={link.name}
+                    className="relative"
+                    onMouseEnter={() => setServicesDropdownOpen(true)}
+                    onMouseLeave={() => setServicesDropdownOpen(false)}
+                  >
+                    <button
+                      type="button"
+                      onClick={() => setServicesDropdownOpen((prev) => !prev)}
+                      className={`group inline-flex items-center gap-1 text-xs uppercase tracking-architectural font-medium transition-colors py-1 cursor-pointer focus:outline-none ${
+                        isActive ? 'text-terracotta font-semibold' : 'text-charcoal hover:text-terracotta'
+                      }`}
+                    >
+                      <span>{link.name}</span>
+                      <ChevronDown className={`w-3 h-3 transition-transform duration-200 ${servicesDropdownOpen ? 'rotate-180 text-terracotta' : 'text-charcoal-400'}`} />
+                      <span
+                        className={`absolute bottom-0 left-0 h-[1.5px] bg-terracotta transition-all duration-300 ease-out ${
+                          isActive ? 'w-full' : 'w-0 group-hover:w-full'
+                        }`}
+                      />
+                    </button>
+
+                    {/* Services Dropdown Menu */}
+                    <AnimatePresence>
+                      {servicesDropdownOpen && (
+                        <motion.div
+                          initial={{ opacity: 0, y: 8, scale: 0.98 }}
+                          animate={{ opacity: 1, y: 0, scale: 1 }}
+                          exit={{ opacity: 0, y: 8, scale: 0.98 }}
+                          transition={{ duration: 0.15 }}
+                          className="absolute top-full left-0 w-64 bg-warm-white border border-charcoal/15 shadow-xl py-2 mt-1 z-50 backdrop-blur-md"
+                        >
+                          {serviceItems.map((item) => (
+                            <Link
+                              key={item.path}
+                              to={item.path}
+                              className={`block px-4 py-2.5 text-xs font-mono transition-colors ${
+                                location.pathname === item.path
+                                  ? 'bg-soft-cream/80 text-terracotta font-semibold border-l-2 border-terracotta'
+                                  : 'text-charcoal-700 hover:bg-soft-cream/40 hover:text-terracotta'
+                              }`}
+                            >
+                              {item.name}
+                            </Link>
+                          ))}
+                        </motion.div>
+                      )}
+                    </AnimatePresence>
+                  </div>
                 );
               }
 
@@ -148,11 +225,15 @@ export default function Navbar({ onOpenPlanModal }) {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3 }}
-            className="md:hidden bg-warm-white border-b border-charcoal/10 overflow-hidden"
+            className="md:hidden bg-warm-white border-b border-charcoal/10 overflow-hidden max-h-[85vh] overflow-y-auto"
           >
-            <div className="px-6 pt-4 pb-6 space-y-4">
+            <div className="px-6 pt-4 pb-6 space-y-3">
               {navLinks.map((link) => {
-                const isActive = (link.name === 'About' && isAboutPage) || (link.name === 'Home' && !isAboutPage);
+                const isActive = (link.name === 'About' && isAboutPage) || 
+                                 (link.name === 'Services' && isServicesActive) || 
+                                 (link.name === 'Blogs' && isBlogActive) || 
+                                 (link.name === 'Contact' && isContactActive) || 
+                                 (link.name === 'Home' && !isAboutPage && !isServicesActive && !isBlogActive && !isContactActive);
 
                 if (link.isAction) {
                   return (
@@ -166,6 +247,45 @@ export default function Navbar({ onOpenPlanModal }) {
                     >
                       {link.name}
                     </button>
+                  );
+                }
+
+                if (link.hasDropdown) {
+                  return (
+                    <div key={link.name} className="border-b border-charcoal/5 pb-2">
+                      <button
+                        type="button"
+                        onClick={() => setMobileServicesExpanded(!mobileServicesExpanded)}
+                        className={`w-full flex items-center justify-between py-2 text-left cursor-pointer focus:outline-none`}
+                      >
+                        <span
+                          className={`text-sm uppercase tracking-wider font-medium ${
+                            isServicesActive ? 'text-terracotta font-semibold' : 'text-charcoal hover:text-terracotta'
+                          }`}
+                        >
+                          Services
+                        </span>
+                        <ChevronDown className={`w-4 h-4 transition-transform ${mobileServicesExpanded ? 'rotate-180 text-terracotta' : 'text-charcoal-400'}`} />
+                      </button>
+
+                      {/* Expanded Mobile Services */}
+                      {mobileServicesExpanded && (
+                        <div className="pl-4 space-y-2 pt-1 pb-2 border-l-2 border-terracotta/30 ml-1">
+                          {serviceItems.map((item) => (
+                            <Link
+                              key={item.path}
+                              to={item.path}
+                              onClick={() => setMobileMenuOpen(false)}
+                              className={`block text-xs font-mono py-1 ${
+                                location.pathname === item.path ? 'text-terracotta font-bold' : 'text-charcoal-600 hover:text-terracotta'
+                              }`}
+                            >
+                              {item.name}
+                            </Link>
+                          ))}
+                        </div>
+                      )}
+                    </div>
                   );
                 }
 
@@ -200,6 +320,7 @@ export default function Navbar({ onOpenPlanModal }) {
                   </a>
                 );
               })}
+
               <div className="pt-2">
                 <button
                   onClick={() => {

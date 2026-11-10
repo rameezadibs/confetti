@@ -2,6 +2,15 @@ import React, { useEffect } from 'react';
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import Home from './pages/Home';
 import About from './pages/About';
+import Services from './pages/Services';
+import ExhibitionStandsDubai from './pages/services/ExhibitionStandsDubai';
+import CorporateGalasDubai from './pages/services/CorporateGalasDubai';
+import ProductLaunchesDubai from './pages/services/ProductLaunchesDubai';
+import CorporateConferencesDubai from './pages/services/CorporateConferencesDubai';
+import BrandActivationsDubai from './pages/services/BrandActivationsDubai';
+import Blog from './pages/Blog';
+import Contact from './pages/Contact';
+import WhatsAppButton from './components/WhatsAppButton';
 
 // Automatically handle instant top scrolling on page transitions or smooth hash navigation
 function ScrollManager() {
@@ -43,13 +52,23 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
+        <Route path="/services" element={<Services />} />
+        {/* Dedicated Individual Service Routes */}
+        <Route path="/services/exhibition-stands-dubai" element={<ExhibitionStandsDubai />} />
+        <Route path="/services/corporate-galas-dubai" element={<CorporateGalasDubai />} />
+        <Route path="/services/product-launches-dubai" element={<ProductLaunchesDubai />} />
+        <Route path="/services/corporate-conferences-dubai" element={<CorporateConferencesDubai />} />
+        <Route path="/services/brand-activations-dubai" element={<BrandActivationsDubai />} />
+        {/* Blog Route */}
+        <Route path="/blog" element={<Blog />} />
+        <Route path="/blogs" element={<Blog />} />
         {/* Route aliases for related navigation paths */}
-        <Route path="/services" element={<Home />} />
         <Route path="/projects" element={<Home />} />
-        <Route path="/process" element={<Home />} />
-        <Route path="/contact" element={<Home />} />
+        <Route path="/process" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
         <Route path="*" element={<Home />} />
       </Routes>
+      <WhatsAppButton />
     </BrowserRouter>
   );
 }

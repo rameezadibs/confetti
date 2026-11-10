@@ -26,7 +26,7 @@ export const projectsData = [
     accent: "charcoal",
     span: "col-span-12 lg:col-span-4",
     aspectRatio: "aspect-[4/5] lg:aspect-auto",
-    excerpt: "Award-winning custom pavilion at Dubai World Trade Centre featuring cantilevered meeting spaces and ambient recessed LED linear architecture.",
+    excerpt: "Award-winning custom pavilion featuring cantilevered meeting spaces and ambient recessed LED linear architecture.",
     client: "Quantum Connectivity",
     size: "480 sqm",
     highlight: "Winner of Best Architectural Stand 2026"

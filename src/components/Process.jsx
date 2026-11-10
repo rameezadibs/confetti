@@ -40,7 +40,7 @@ export default function Process() {
   ];
 
   return (
-    <section id="process" className="relative pt-12 sm:pt-16 pb-10 sm:pb-14 bg-warm-white overflow-hidden bg-grid-pattern">
+    <section id="process" className="relative pt-8 sm:pt-10 pb-16 sm:pb-20 bg-warm-white border-t border-charcoal/10 overflow-hidden bg-grid-pattern">
       <ConfettiFragments count={5} theme="terracotta" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">

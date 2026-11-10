@@ -64,7 +64,10 @@ export default function Testimonials() {
                     {current.clientName}
                   </div>
                   <div className="text-xs text-charcoal-500 font-medium mt-0.5">
-                    {current.position} • <span className="text-terracotta font-semibold">{current.company}</span>
+                    {current.position}
+                    {current.location && (
+                      <> • <span className="text-terracotta font-semibold">{current.location}</span></>
+                    )}
                   </div>
                 </div>
 

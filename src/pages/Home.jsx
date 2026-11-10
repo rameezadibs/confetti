@@ -1,11 +1,9 @@
 import React, { useState } from 'react';
 import Navbar from '../components/Navbar';
 import Hero from '../components/Hero';
-import Intro from '../components/Intro';
+import Stats from '../components/Stats';
 import Services from '../components/Services';
 import WhyConfetti from '../components/WhyConfetti';
-import Process from '../components/Process';
-import Stats from '../components/Stats';
 import Testimonials from '../components/Testimonials';
 import CTA from '../components/CTA';
 import Footer from '../components/Footer';
@@ -27,30 +25,22 @@ export default function Home() {
 
       {/* Main Content Sections */}
       <main className="flex-grow">
-        {/* 1. Hero Section */}
+        {/* 1. Clean Editorial Hero */}
         <Hero onStartProject={(service) => handleOpenPlanModal(service || '')} />
 
-        {/* 2. Intro / Who We Are */}
-        <Intro onOpenPlanModal={() => handleOpenPlanModal('')} />
-
-        {/* 3. Core Services */}
-        <Services onSelectService={(service) => handleOpenPlanModal(service)} />
-
-        {/* 4. Experience / Differentiators (Why Confetti) */}
-        <div id="why-confetti">
-          <WhyConfetti />
-        </div>
-
-        {/* 5. Process Section */}
-        <Process />
-
-        {/* 6. Numbers / Impact Statistics */}
+        {/* 2. Sleek Ticker & Metric Strip */}
         <Stats />
 
-        {/* 7. Testimonial Section */}
+        {/* 3. Core Services in Alternating Editorial Rows */}
+        <Services onSelectService={(service) => handleOpenPlanModal(service)} />
+
+        {/* 4. The Confetti Standard / Direct Workshop Capabilities */}
+        <WhyConfetti />
+
+        {/* 5. Client Perspectives */}
         <Testimonials />
 
-        {/* 8. Closing Bold CTA */}
+        {/* 6. Closing Bold CTA */}
         <CTA onStartProject={() => handleOpenPlanModal('')} />
       </main>
 

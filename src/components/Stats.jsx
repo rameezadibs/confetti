@@ -1,88 +1,102 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ConfettiFragments } from './GeometricDecoration';
 
 export default function Stats() {
   const stats = [
     {
-      value: '150+',
-      label: 'Experiences Delivered',
-      detail: 'From high-profile galas to international expo builds',
-    },
-    {
-      value: '50+',
-      label: 'Brands Collaborated With',
-      detail: 'Multinational corporations, luxury houses & government bodies',
-    },
-    {
       value: '10+',
-      label: 'Years of Creative Production',
-      detail: 'Seasoned in-house directors and master fabricators',
+      unit: 'Years',
+      label: 'Bespoke Production',
+      detail: 'Master carpenters, technical directors & in-house joinery',
     },
     {
-      value: 'UAE',
-      label: 'Across All Emirates',
-      detail: 'Seamless delivery in Dubai, Abu Dhabi, Sharjah & beyond',
+      value: '150+',
+      unit: 'Events',
+      label: 'Curated Experiences',
+      detail: 'From double-deck pavilions to luxury royal galas',
+    },
+    {
+      value: '50k+',
+      unit: 'Guests',
+      label: 'Wowed Across UAE',
+      detail: 'High-profile summits, summits, activations & trade expos',
+    },
+    {
+      value: '100%',
+      unit: 'Turnkey',
+      label: 'Direct Delivery',
+      detail: 'In-house workshop fabrication with zero third-party delay',
     },
   ];
 
+  const tickerItems = [
+    'Bespoke Exhibition Stands',
+    'Corporate Galas & Awards',
+    'High-Impact Product Launches',
+    'Summits & Conferences',
+    'Experiential Brand Activations',
+    '100% In-House UAE Fabrication',
+    'Civil Defense & Structural Permits',
+  ];
+
   return (
-    <section className="relative pt-10 sm:pt-14 pb-10 sm:pb-12 bg-charcoal text-warm-white overflow-hidden bg-dark-grid-pattern border-t border-b border-warm-white/10">
-      {/* Restrained light geometric confetti shards */}
-      <ConfettiFragments count={5} theme="dark" />
-
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
-        {/* Section Label */}
-        <div className="flex items-center justify-between mb-8 sm:mb-12">
-          <div className="flex items-center gap-3 text-terracotta text-xs font-bold uppercase tracking-ultra-wide">
-            <span className="w-2 h-2 bg-terracotta rotate-45 inline-block" />
-            <span>MEASURED IMPACT</span>
+    <section className="relative bg-charcoal text-warm-white overflow-hidden border-t border-b border-warm-white/10">
+      
+      {/* Sleek Moving Ticker Ribbon */}
+      <div className="py-3.5 bg-charcoal-900 border-b border-warm-white/10 overflow-hidden select-none">
+        <div className="flex whitespace-nowrap animate-marquee pl-6 sm:pl-10">
+          <div className="flex items-center gap-8 text-[11px] font-mono tracking-widest uppercase text-warm-white/70">
+            <span className="text-terracotta">✦</span>
+            {tickerItems.map((item, idx) => (
+              <React.Fragment key={idx}>
+                <span>{item}</span>
+                <span className="text-terracotta">✦</span>
+              </React.Fragment>
+            ))}
           </div>
-          <span className="text-[11px] text-warm-white/50 font-mono uppercase tracking-wider">
-            [ Verified Studio Metrics • UAE ]
-          </span>
+          <div className="flex items-center gap-8 text-[11px] font-mono tracking-widest uppercase text-warm-white/70 ml-8" aria-hidden="true">
+            <span className="text-terracotta">✦</span>
+            {tickerItems.map((item, idx) => (
+              <React.Fragment key={`repeat-${idx}`}>
+                <span>{item}</span>
+                <span className="text-terracotta">✦</span>
+              </React.Fragment>
+            ))}
+          </div>
         </div>
+      </div>
 
-        {/* Minimal Editorial Statistics Grid (Dark Theme with Hairline Dividers) */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-warm-white/15">
+      {/* 4 Minimal Metric Columns */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-12 pb-8 sm:pb-10">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 divide-y sm:divide-y-0 sm:divide-x divide-warm-white/10">
           {stats.map((stat, index) => (
             <motion.div
               key={stat.label}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 15 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: '-60px' }}
-              transition={{ duration: 0.6, delay: index * 0.1 }}
-              className="py-8 sm:py-4 px-4 sm:px-8 flex flex-col justify-between group hover:bg-charcoal-700/30 transition-colors duration-300"
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: index * 0.1 }}
+              className={`flex flex-col justify-between ${index !== 0 ? 'sm:pl-8' : ''} ${index > 1 ? 'pt-8 sm:pt-0' : ''}`}
             >
               <div>
-                {/* Oversized Typography */}
-                <div className="text-5xl sm:text-6xl lg:text-7xl font-display font-extrabold text-white tracking-tight">
-                  <span className="group-hover:text-terracotta transition-colors duration-300">
+                <div className="flex items-baseline gap-1">
+                  <span className="text-4xl sm:text-5xl lg:text-6xl font-display font-extrabold text-white tracking-tight">
                     {stat.value}
                   </span>
                 </div>
-
-                <div className="text-base sm:text-lg font-display font-bold text-warm-white mt-3">
+                <div className="text-sm font-display font-bold text-warm-white mt-2">
                   {stat.label}
                 </div>
               </div>
 
-              <div className="mt-4 pt-3 border-t border-warm-white/10 text-xs text-warm-white/60 font-normal leading-relaxed">
+              <p className="text-xs text-warm-white/50 mt-3 font-normal leading-relaxed">
                 {stat.detail}
-              </div>
+              </p>
             </motion.div>
           ))}
         </div>
-
-        {/* Footnote note */}
-        <div className="mt-12 text-center">
-          <p className="text-[11px] text-warm-white/40 italic">
-            * Benchmark figures reflecting Confetti Planner studio delivery and experiential production across the United Arab Emirates.
-          </p>
-        </div>
-
       </div>
+
     </section>
   );
 }

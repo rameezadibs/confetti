@@ -22,13 +22,13 @@ export default function Footer({ onOpenPlanModal }) {
             </Link>
             
             <p className="text-sm text-warm-white/70 font-normal leading-relaxed max-w-sm">
-              Creative event experiences designed, produced and delivered across the UAE. From concept strategy to structural fabrication and live show calling.
+              Confetti Planner is a Dubai-based corporate event production and experiential company delivering exhibitions, galas, launches, conferences and brand activations across the UAE.
             </p>
 
             <div className="pt-2 space-y-2 text-xs text-warm-white/60">
               <div className="flex items-center gap-2">
                 <MapPin className="w-3.5 h-3.5 text-terracotta" />
-                <span>Dubai & Abu Dhabi, United Arab Emirates</span>
+                <span>Dubai, United Arab Emirates</span>
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-3.5 h-3.5 text-terracotta" />
@@ -44,19 +44,21 @@ export default function Footer({ onOpenPlanModal }) {
             </h4>
             <ul className="space-y-2.5 text-xs text-warm-white/80">
               <li>
-                <Link to="/about" className="hover:text-terracotta transition-colors">About Studio</Link>
+                <Link to="/" className="hover:text-terracotta transition-colors">Home</Link>
               </li>
               <li>
-                <a href="/#services" className="hover:text-terracotta transition-colors">Core Services</a>
+                <Link to="/about" className="hover:text-terracotta transition-colors">About</Link>
               </li>
               <li>
-                <a href="/#process" className="hover:text-terracotta transition-colors">Our Process</a>
+                <Link to="/services" className="hover:text-terracotta transition-colors">Services</Link>
               </li>
               <li>
-                <a href="/#why-confetti" className="hover:text-terracotta transition-colors">Why Confetti</a>
+                <Link to="/blog" className="hover:text-terracotta transition-colors">Blogs</Link>
               </li>
               <li>
-                <span className="text-warm-white/40 cursor-not-allowed">Careers (Hiring Q3)</span>
+                <Link to="/contact" className="hover:text-terracotta transition-colors">
+                  Contact
+                </Link>
               </li>
             </ul>
           </div>
@@ -68,29 +70,29 @@ export default function Footer({ onOpenPlanModal }) {
             </h4>
             <ul className="space-y-2.5 text-xs text-warm-white/80">
               <li>
-                <button onClick={() => onOpenPlanModal('Exhibition Stands')} className="hover:text-terracotta transition-colors text-left">
+                <Link to="/services/exhibition-stands-dubai" className="hover:text-terracotta transition-colors block">
                   Exhibition Stands
-                </button>
+                </Link>
               </li>
               <li>
-                <button onClick={() => onOpenPlanModal('Corporate Galas')} className="hover:text-terracotta transition-colors text-left">
+                <Link to="/services/corporate-galas-dubai" className="hover:text-terracotta transition-colors block">
                   Corporate Galas
-                </button>
+                </Link>
               </li>
               <li>
-                <button onClick={() => onOpenPlanModal('Product Launches')} className="hover:text-terracotta transition-colors text-left">
+                <Link to="/services/product-launches-dubai" className="hover:text-terracotta transition-colors block">
                   Product Launches
-                </button>
+                </Link>
               </li>
               <li>
-                <button onClick={() => onOpenPlanModal('Corporate Conferences')} className="hover:text-terracotta transition-colors text-left">
+                <Link to="/services/corporate-conferences-dubai" className="hover:text-terracotta transition-colors block">
                   Corporate Conferences
-                </button>
+                </Link>
               </li>
               <li>
-                <button onClick={() => onOpenPlanModal('Brand Activations')} className="hover:text-terracotta transition-colors text-left">
+                <Link to="/services/brand-activations-dubai" className="hover:text-terracotta transition-colors block">
                   Brand Activations
-                </button>
+                </Link>
               </li>
             </ul>
           </div>
