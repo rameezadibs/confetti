@@ -1,0 +1,109 @@
+{
+  "mode": "built-in image_gen",
+  "assets": [
+    {
+      "id": "popcorn",
+      "prompt": "Use case: product-mockup. Create a photorealistic premium event rental catalog photograph for Popcorn Station: a classic white countertop popcorn station with a glass kettle popcorn machine full of golden popcorn, neatly arranged filled paper scoop boxes and a small serving scoop. Refined warm neutral event venue background, soft daylight, ivory and natural wood styling, realistic appetizing food textures. Landscape 4:3 composition, entire station clearly visible centered with generous cropping margins for website cards. No people, lettering, logos, watermark, collage or graphics."
+    },
+    {
+      "id": "sweet-corn",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Sweet Corn Station. Details: Steamed tender sweet corn kernels served piping hot in elegant eco-cups. Accompanied by a curated gourmet seasoning bar featuring salted European butter, smoked paprika, lime zest, parmesan, chili flakes, and black pepper. Ideal for outdoor evening gatherings and lively expos.. Show the food prominently with its serving station behind, in a refined warm neutral venue, ivory counter and natural wood accents, soft daylight, appetizing realistic textures, editorial commercial photography. Landscape 4:3 framing with generous crop margins, cohesive elegant catalog style. No people, text, logos, watermarks or collage."
+    },
+    {
+      "id": "spiral-potatoes",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Spiral Potatoes. Details: Whole russet potatoes spiralized fresh on-site, mounted on bamboo skewers, flash-crisped to golden perfection, and dusted with choice of artisanal seasoning dusts (sour cream & onion, spicy peri-peri, cheddar cheese, or sea salt vinegar). High visual engagement for all guest demographics.. Show the food prominently with its serving station behind, in a refined warm neutral venue, ivory counter and natural wood accents, soft daylight, appetizing realistic textures, editorial commercial photography. Landscape 4:3 framing with generous crop margins, cohesive elegant catalog style. No people, text, logos, watermarks or collage."
+    },
+    {
+      "id": "mini-burgers",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Mini Burgers. Details: Sizzled live on a flat-top plancha griddle. Prime Angus beef patties and marinated chicken sliders served inside toasted golden brioche buns with aged cheddar, caramelized onion relish, crisp butterhead lettuce, and signature house burger sauce. Vegetarian halloumi and plant-based sliders available on request.. Show the food prominently with its serving station behind, in a refined warm neutral venue, ivory counter and natural wood accents, soft daylight, appetizing realistic textures, editorial commercial photography. Landscape 4:3 framing with generous crop margins, cohesive elegant catalog style. No people, text, logos, watermarks or collage."
+    },
+    {
+      "id": "cotton-candy",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Cotton Candy. Product details: Spun live on white organic paper cones before guests. Flavors include classic carnival pink vanilla, blue raspberry, passionfruit, and organic spun sugar. Adds a whimsical, nostalgic, highly photogenic centerpiece to both outdoor garden events and corporate celebrations.. Show the food or beverage prominently with its elegant serving station behind. Refined warm neutral event venue, ivory and natural wood styling, soft daylight, realistic textures, polished commercial photography. Landscape 4:3 composition with crop margins. No people, lettering, logos, watermarks, collage or graphics."
+    },
+    {
+      "id": "ice-cream",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Artisanal Ice Cream. Product details: Hand-scooped premium Italian gelato and dairy-free fruit sorbets served from a refrigerated display counter or boutique cart. Accompanied by waffle cones, waffle cups, colorful sprinkles, crushed pistachios, chocolate flakes, and fruit coulis.. Show the food or beverage prominently with its elegant serving station behind. Refined warm neutral event venue, ivory and natural wood styling, soft daylight, realistic textures, polished commercial photography. Landscape 4:3 composition with crop margins. No people, lettering, logos, watermarks, collage or graphics."
+    },
+    {
+      "id": "frozen-yogurt",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Frozen Yogurt. Product details: Soft-serve swirled frozen Greek yogurt offering a crisp, refreshing, and guilt-free sweet alternative. Guest topping counter includes fresh Dubai berries, sliced kiwi, chia seeds, granola crunch, honey drizzle, and dark chocolate drops.. Show the food or beverage prominently with its elegant serving station behind. Refined warm neutral event venue, ivory and natural wood styling, soft daylight, realistic textures, polished commercial photography. Landscape 4:3 composition with crop margins. No people, lettering, logos, watermarks, collage or graphics."
+    },
+    {
+      "id": "chocolate-fountain",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Chocolate Fountain. Product details: Multi-tiered cascading Belgian chocolate fountain (choice of dark, milk, or white chocolate) creating an irresistible visual and aromatic centerpiece. Surrounded by an opulent dipping skewer spread of fresh strawberries, marshmallows, brownie bites, banana coins, and pretzel crisps.. Show the food or beverage prominently with its elegant serving station behind. Refined warm neutral event venue, ivory and natural wood styling, soft daylight, realistic textures, polished commercial photography. Landscape 4:3 composition with crop margins. No people, lettering, logos, watermarks, collage or graphics."
+    },
+    {
+      "id": "crepes",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Made-to-Order Crepes. Product details: Hand-swirled French sweet crepes baked thin on round electric biligs. Folded warm with fillings of choice: banana and Belgian chocolate, wild berry compote, lemon and brown sugar, or crunchy pistachio praline.. Show the food or beverage prominently with its elegant serving station behind. Refined warm neutral event venue, ivory and natural wood styling, soft daylight, realistic textures, polished commercial photography. Landscape 4:3 composition with crop margins. No people, lettering, logos, watermarks, collage or graphics."
+    },
+    {
+      "id": "donut-bar",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Artisanal Donut Wall. Product details: A freestanding architectural wooden peg wall or tiered marble plinth display featuring assorted freshly glazed rings: salted caramel crunch, rose water pistachio, chocolate ganache, and raspberry glaze. Doubles as a stunning photogenic backdrop.. Show the food or beverage prominently with its elegant serving station behind. Refined warm neutral event venue, ivory and natural wood styling, soft daylight, realistic textures, polished commercial photography. Landscape 4:3 composition with crop margins. No people, lettering, logos, watermarks, collage or graphics."
+    },
+    {
+      "id": "candy-bar",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Curated Candy Bar. Product details: An editorial apothecary-style table laden with vintage glassware, tiered crystal pedestals, and antique tongs. Filled with premium gummy sweets, artisanal sours, licorice pastels, chocolate pearls, and bespoke paper favor bags for guests to pack and take home.. Show the food or beverage prominently with its elegant serving station behind. Refined warm neutral event venue, ivory and natural wood styling, soft daylight, realistic textures, polished commercial photography. Landscape 4:3 composition with crop margins. No people, lettering, logos, watermarks, collage or graphics."
+    },
+    {
+      "id": "lemonade",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Pressed Lemonade Bar. Product details: Cold-pressed fresh lemons, Persian limes, and Mediterranean botanicals. Served from elegant glass beverage dispensers with floating citrus slices and fresh sprigs of mint and rosemary. Flavors: Classic Cloudy Lemonade, Berry Basil Blush, and Ginger Mint Fizz.. Show the food or beverage prominently with its elegant serving station behind. Refined warm neutral event venue, ivory and natural wood styling, soft daylight, realistic textures, polished commercial photography. Landscape 4:3 composition with crop margins. No people, lettering, logos, watermarks, collage or graphics."
+    },
+    {
+      "id": "mini-pancakes",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Mini Dutch Pancakes. Product details: Authentic Dutch poffertjes prepared live on cast-iron dimpled baking griddles. Served warm and pillowy with a dusting of confectioner sugar, melted salted butter, warm Nutella, lotus biscoff spread, and fresh strawberry slices.. Show the food or beverage prominently with its elegant serving station behind. Refined warm neutral event venue, ivory and natural wood styling, soft daylight, realistic textures, polished commercial photography. Landscape 4:3 composition with crop margins. No people, lettering, logos, watermarks, collage or graphics."
+    },
+    {
+      "id": "hot-chocolate",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Warm Hot Chocolate. Product details: Rich single-origin melted chocolate whisked with steaming whole milk in insulated brass urns. Includes a topping bar with mini marshmallows, cinnamon quills, chocolate shavings, whipped cream, and caramel drizzle.. Show the food or beverage prominently with its elegant serving station behind. Refined warm neutral event venue, ivory and natural wood styling, soft daylight, realistic textures, polished commercial photography. Landscape 4:3 composition with crop margins. No people, lettering, logos, watermarks, collage or graphics."
+    },
+    {
+      "id": "sweet-treat-cart",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Sweet Treat Cart Setup. Product details: An architectural mobile display cart engineered for pastry presentations, candy displays, and dessert bars. Includes battery-powered warm LED spotlighting, concealed under-counter replenishment storage, and modular shelving tiers.. Show the entire cart including wheels and canopy, three-quarter view, centered with ample space on all sides. Refined warm neutral event venue, ivory and natural wood styling, soft daylight, realistic textures, polished commercial photography. Landscape 4:3 composition with crop margins. No people, lettering, logos, watermarks, collage or graphics."
+    },
+    {
+      "id": "popcorn-cart",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Popcorn Cart Setup. Product details: A dedicated mobile popcorn serving vehicle with classic wheeled chassis, internal heated chamber, and retro brass fixtures. Ideal for venue lobbies, garden lawns, movie nights, and convention halls seeking authentic vintage charm.. Show the entire cart including wheels and canopy, three-quarter view, centered with ample space on all sides. Refined warm neutral event venue, ivory and natural wood styling, soft daylight, realistic textures, polished commercial photography. Landscape 4:3 composition with crop margins. No people, lettering, logos, watermarks, collage or graphics."
+    },
+    {
+      "id": "gahwa-service",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Traditional Gahwa Service. Product details: Authentic Emirati hospitality presented by traditionally attired Pourers (Sabbab). Cardamom-infused golden Gahwa served hot from gleaming heritage Dallah coffee pots into finjan cups, paired with stuffed premium Khalas, Fardh, and Medjool dates on copper trays.. Show the food or beverage prominently with its elegant serving station behind. Refined warm neutral event venue, ivory and natural wood styling, soft daylight, realistic textures, polished commercial photography. Landscape 4:3 composition with crop margins. No people, lettering, logos, watermarks, collage or graphics."
+    },
+    {
+      "id": "ice-cream-cart",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Ice Cream Cart Setup. Product details: Commercial-grade mobile dipping cart equipped with cold-plate deep freezer holding optimal serving temperatures up to 8 hours without continuous main power. Features 6 gelato tub wells, cone holders, and adjustable fabric awning canopy.. Show the entire cart including wheels and canopy, three-quarter view, centered with ample space on all sides. Refined warm neutral event venue, ivory and natural wood styling, soft daylight, realistic textures, polished commercial photography. Landscape 4:3 composition with crop margins. No people, lettering, logos, watermarks, collage or graphics."
+    },
+    {
+      "id": "charcuterie-bar",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Charcuterie Grazing Table. Product details: An editorial culinary landscape arranged on solid walnut boards, marble risers, and olive wood plinths. Features artisan aged cheeses, halal cold cuts, dried figs, dates, seeded crackers, rosemary focaccia, honeycomb, and roasted nuts.. Show the food or beverage prominently with its elegant serving station behind. Refined warm neutral event venue, ivory and natural wood styling, soft daylight, realistic textures, polished commercial photography. Landscape 4:3 composition with crop margins. No people, lettering, logos, watermarks, collage or graphics."
+    },
+    {
+      "id": "kids-meal-boxes",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Bespoke Kids Meal Boxes. Product details: Architecturally designed custom paper lunch boxes packed with balanced, high-appeal kid-friendly bites: mini chicken or cheese sandwich, organic fruit pouch, juice box, artisan cookie, and an interactive sticker or craft activity sheet.. Show the food or beverage prominently with its elegant serving station behind. Refined warm neutral event venue, ivory and natural wood styling, soft daylight, realistic textures, polished commercial photography. Landscape 4:3 composition with crop margins. No people, lettering, logos, watermarks, collage or graphics."
+    },
+    {
+      "id": "white-food-cart",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Classic White Event Cart. Product details: Fabricated in our UAE carpentry workshop from premium joinery wood with clean satin lacquer finish. Features large spoke wheels, under-counter storage, concealed cable routing chases, and custom branded magnetic signage panels. Available with or without food service equipment.. Show the entire cart including wheels and canopy, three-quarter view, centered with ample space on all sides. Refined warm neutral event venue, ivory and natural wood styling, soft daylight, realistic textures, polished commercial photography. Landscape 4:3 composition with crop margins. No people, lettering, logos, watermarks, collage or graphics."
+    },
+    {
+      "id": "hotdogs",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Classic Hotdogs. Product details: Premium all-beef and chicken franks griddled or steamed, nestled into warm fluffy bakery buns. Complete with an interactive condiment bar featuring Heinz ketchup, Dijon and American mustard, relish, crispy fried shallots, pickled jalapenos, and warm cheddar drizzle.. Show the food or beverage prominently with its elegant serving station behind. Refined warm neutral event venue, ivory and natural wood styling, soft daylight, realistic textures, polished commercial photography. Landscape 4:3 composition with crop margins. No people, lettering, logos, watermarks, collage or graphics."
+    },
+    {
+      "id": "nachos",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Loaded Nachos. Product details: Crisp stone-ground corn tortilla chips warmed in a visible glass display hopper. Poured with silky warm nacho queso sauce and customizable with fresh Pico de Gallo, guacamole, sour cream, sliced jalapenos, and refried beans.. Show the food or beverage prominently with its elegant serving station behind. Refined warm neutral event venue, ivory and natural wood styling, soft daylight, realistic textures, polished commercial photography. Landscape 4:3 composition with crop margins. No people, lettering, logos, watermarks, collage or graphics."
+    },
+    {
+      "id": "fries",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Seasoned Fries. Product details: Skin-on rustic potato fries and sweet potato wedges fried fresh, tossed in shaker drums with gourmet spice blends (truffle parmesan, rosemary garlic sea salt, cajun spice, and sea salt). Served piping hot in upright branded newspaper-style craft paper cones.. Show the food or beverage prominently with its elegant serving station behind. Refined warm neutral event venue, ivory and natural wood styling, soft daylight, realistic textures, polished commercial photography. Landscape 4:3 composition with crop margins. No people, lettering, logos, watermarks, collage or graphics."
+    },
+    {
+      "id": "nuggets",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Crispy Nuggets. Product details: Crisp golden-fried tender chicken and vegan bites served fresh from temperature-controlled display warmers into sleek handheld cardboard cones. Paired with a self-serve or attended dipping sauce flight (honey mustard, smokey BBQ, truffle mayo, sriracha aioli, and sweet chili).. Show the food or beverage prominently with its elegant serving station behind. Refined warm neutral event venue, ivory and natural wood styling, soft daylight, realistic textures, polished commercial photography. Landscape 4:3 composition with crop margins. No people, lettering, logos, watermarks, collage or graphics."
+    },
+    {
+      "id": "lemonade-cart",
+      "prompt": "Use case: product-mockup. Asset: premium event rentals website photograph. Subject: Lemonade Cart Setup. Product details: Designed specifically for high-volume beverage presentation. Features built-in stainless steel ice chests, cup dispensers, and a dual-tier back bar for glassware and garnish displays. Suited for mocktails, fresh juices, and artisanal lemonades.. Show the entire cart including wheels and canopy, three-quarter view, centered with ample space on all sides. Refined warm neutral event venue, ivory and natural wood styling, soft daylight, realistic textures, polished commercial photography. Landscape 4:3 composition with crop margins. No people, lettering, logos, watermarks, collage or graphics."
+    }
+  ]
+}

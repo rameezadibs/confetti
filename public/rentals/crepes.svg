@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="bgGrad_crepes" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#383A3A" />
+      <stop offset="60%" stop-color="#232424" />
+      <stop offset="100%" stop-color="#181919" />
+    </radialGradient>
+    <radialGradient id="glow_crepes" cx="50%" cy="45%" r="40%">
+      <stop offset="0%" stop-color="#B45309" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#B45309" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="metalRim_crepes" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B77458" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#444646" stop-opacity="0.8" />
+    </linearGradient>
+    <pattern id="gridPattern_crepes" width="40" height="40" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="40" y2="0" stroke="#ffffff" stroke-opacity="0.025" stroke-width="1" />
+      <line x1="0" y1="0" x2="0" y2="40" stroke="#ffffff" stroke-opacity="0.025" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Deep Architectural Charcoal Studio Canvas -->
+  <rect width="800" height="600" fill="url(#bgGrad_crepes)" />
+  <rect width="800" height="600" fill="url(#gridPattern_crepes)" />
+  <circle cx="400" cy="270" r="280" fill="url(#glow_crepes)" />
+
+  <!-- Pedestal Base Studio Lighting -->
+  <ellipse cx="400" cy="440" rx="260" ry="36" fill="#111111" opacity="0.7" />
+  <ellipse cx="400" cy="436" rx="220" ry="24" fill="#B77458" opacity="0.12" />
+
+  <!-- Architectural Showcase Plinth Frame -->
+  <rect x="180" y="110" width="440" height="320" fill="#1e1f1f" fill-opacity="0.6" stroke="url(#metalRim_crepes)" stroke-width="1" rx="2" />
+  <rect x="190" y="120" width="420" height="300" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1" />
+
+  <!-- Corner Alignment Crosshairs -->
+  <g stroke="#B77458" stroke-width="1.5" opacity="0.7">
+    <line x1="180" y1="120" x2="180" y2="110" />
+    <line x1="180" y1="110" x2="190" y2="110" />
+    <line x1="620" y1="120" x2="620" y2="110" />
+    <line x1="620" y1="110" x2="610" y2="110" />
+    <line x1="180" y1="420" x2="180" y2="430" />
+    <line x1="180" y1="430" x2="190" y2="430" />
+    <line x1="620" y1="420" x2="620" y2="430" />
+    <line x1="620" y1="430" x2="610" y2="430" />
+  </g>
+
+  <!-- Large Central Stylized Icon Embossed -->
+  <circle cx="400" cy="240" r="82" fill="#272929" stroke="#B45309" stroke-width="1.5" stroke-opacity="0.4" />
+  <circle cx="400" cy="240" r="68" fill="#1a1b1b" stroke="#B77458" stroke-width="1" stroke-opacity="0.2" />
+  <text x="400" y="268" font-family="'Apple Color Emoji', 'Segoe UI Emoji', sans-serif" font-size="68" text-anchor="middle">🫐</text>
+
+  <!-- Curatorial Item Label Inside Plate -->
+  <text x="400" y="348" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" letter-spacing="3" fill="#B77458" text-anchor="middle">SWEET TREATS</text>
+  <text x="400" y="378" font-family="'Playfair Display', Georgia, serif" font-size="24" font-weight="600" fill="#F7F3EE" text-anchor="middle">Made-to-Order Crepes</text>
+  <text x="400" y="402" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="300" fill="#9CA3AF" text-anchor="middle">Parisian Sweet Creperie Station</text>
+
+  <!-- Brand Signature Header and Footer Ledger -->
+  <g fill="#ffffff" opacity="0.4" font-family="monospace" font-size="10" letter-spacing="2">
+    <text x="40" y="46">CONFETTI PLANNER // RENTALS</text>
+    <text x="760" y="46" text-anchor="end">DUBAI • UAE</text>
+    <text x="40" y="564">SPEC: 4:3 ARCHITECTURAL RATIO</text>
+    <text x="760" y="564" text-anchor="end">CURATED EXPERIENCE</text>
+  </g>
+  <circle cx="40" cy="42" r="2" fill="#B77458" />
+  <circle cx="760" cy="42" r="2" fill="#B77458" />
+</svg>

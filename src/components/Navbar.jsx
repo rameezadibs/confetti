@@ -46,6 +46,8 @@ export default function Navbar({ onOpenPlanModal }) {
     { name: 'Home', path: '/', isRoute: true },
     { name: 'About', path: '/about', isRoute: true },
     { name: 'Services', path: '/services', isRoute: true, hasDropdown: true },
+    { name: 'Rentals', path: '/rentals', isRoute: true },
+    { name: 'Portfolio', path: '/portfolio', isRoute: true },
     { name: 'Blogs', path: '/blog', isRoute: true },
     { name: 'Contact', path: '/contact', isRoute: true },
   ];

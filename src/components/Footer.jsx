@@ -53,6 +53,12 @@ export default function Footer({ onOpenPlanModal }) {
                 <Link to="/services" className="hover:text-terracotta transition-colors">Services</Link>
               </li>
               <li>
+                <Link to="/rentals" className="hover:text-terracotta transition-colors">Rentals &amp; Live Stations</Link>
+              </li>
+              <li>
+                <Link to="/portfolio" className="hover:text-terracotta transition-colors">Portfolio</Link>
+              </li>
+              <li>
                 <Link to="/blog" className="hover:text-terracotta transition-colors">Blogs</Link>
               </li>
               <li>

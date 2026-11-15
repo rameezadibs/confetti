@@ -10,6 +10,8 @@ import CorporateConferencesDubai from './pages/services/CorporateConferencesDuba
 import BrandActivationsDubai from './pages/services/BrandActivationsDubai';
 import Blog from './pages/Blog';
 import Contact from './pages/Contact';
+import Portfolio from './pages/Portfolio';
+import Rentals from './pages/Rentals';
 import WhatsAppButton from './components/WhatsAppButton';
 
 // Automatically handle instant top scrolling on page transitions or smooth hash navigation
@@ -62,8 +64,10 @@ function App() {
         {/* Blog Route */}
         <Route path="/blog" element={<Blog />} />
         <Route path="/blogs" element={<Blog />} />
+        <Route path="/portfolio" element={<Portfolio />} />
+        <Route path="/rentals" element={<Rentals />} />
         {/* Route aliases for related navigation paths */}
-        <Route path="/projects" element={<Home />} />
+        <Route path="/projects" element={<Portfolio />} />
         <Route path="/process" element={<About />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="*" element={<Home />} />
