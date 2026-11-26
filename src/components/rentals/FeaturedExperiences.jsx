@@ -5,22 +5,22 @@ export default function FeaturedExperiences() {
   const images = [
     {
       id: 'img-1',
-      src: '/rentals/1.png',
+      src: 'https://res.cloudinary.com/cqqkyt5x/image/upload/11',
       alt: 'Event Furniture & Equipment Rental Dubai'
     },
     {
       id: 'img-2',
-      src: '/rentals/3.png',
+      src: 'https://res.cloudinary.com/cqqkyt5x/image/upload/13',
       alt: 'Event Furniture & Equipment Rental Dubai'
     },
     {
       id: 'img-3',
-      src: '/rentals/4.png',
+      src: 'https://res.cloudinary.com/cqqkyt5x/image/upload/14',
       alt: 'Event Furniture & Equipment Rental Dubai'
     },
     {
       id: 'img-4',
-      src: '/rentals/5.png',
+      src: 'https://res.cloudinary.com/cqqkyt5x/image/upload/15',
       alt: 'Event Furniture & Equipment Rental Dubai'
     }
   ];

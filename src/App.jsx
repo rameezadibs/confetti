@@ -57,7 +57,9 @@ function App() {
         <Route path="/services" element={<Services />} />
         {/* Dedicated Individual Service Routes */}
         <Route path="/services/exhibition-stands-dubai" element={<ExhibitionStandsDubai />} />
+        <Route path="/exhibition-stands-dubai" element={<ExhibitionStandsDubai />} />
         <Route path="/services/corporate-galas-dubai" element={<CorporateGalasDubai />} />
+        <Route path="/corporate-galas-dubai" element={<CorporateGalasDubai />} />
         <Route path="/services/product-launches-dubai" element={<ProductLaunchesDubai />} />
         <Route path="/services/corporate-conferences-dubai" element={<CorporateConferencesDubai />} />
         <Route path="/services/brand-activations-dubai" element={<BrandActivationsDubai />} />

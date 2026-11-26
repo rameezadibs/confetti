@@ -123,7 +123,7 @@ export default function ExhibitionStandsDubai() {
               <div className="lg:col-span-5">
                 <div className="relative aspect-[16/11] overflow-hidden bg-charcoal shadow-2xl">
                   <img
-                    src="/services/exhibition.png"
+                    src="https://res.cloudinary.com/cqqkyt5x/image/upload/exhibition"
                     alt="Custom double deck exhibition stand in Dubai"
                     className="w-full h-full object-cover"
                     loading="eager"
@@ -187,7 +187,7 @@ export default function ExhibitionStandsDubai() {
               <div className="lg:col-span-6">
                 <div className="relative aspect-[16/10] overflow-hidden bg-charcoal shadow-xl">
                   <img
-                    src="/services/exhibition2.png"
+                    src="https://res.cloudinary.com/cqqkyt5x/image/upload/exhibition2"
                     alt="Precision exhibition stand fabrication in Dubai"
                     className="w-full h-full object-cover"
                     loading="lazy"

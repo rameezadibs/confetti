@@ -122,7 +122,7 @@ export default function CorporateGalasDubai() {
               <div className="lg:col-span-5">
                 <div className="relative aspect-[16/11] overflow-hidden bg-charcoal shadow-2xl">
                   <img
-                    src="/services/events.png"
+                    src="https://res.cloudinary.com/cqqkyt5x/image/upload/events"
                     alt="Luxury corporate gala dinner staging in Dubai"
                     className="w-full h-full object-cover"
                     loading="eager"
@@ -186,7 +186,7 @@ export default function CorporateGalasDubai() {
               <div className="lg:col-span-6">
                 <div className="relative aspect-[16/10] overflow-hidden bg-charcoal shadow-xl">
                   <img
-                    src="/services/events2.png"
+                    src="https://res.cloudinary.com/cqqkyt5x/image/upload/events2"
                     alt="Corporate awards ceremony production in Dubai"
                     className="w-full h-full object-cover"
                     loading="lazy"

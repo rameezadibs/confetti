@@ -101,7 +101,7 @@ export default function RentalsHero({ onBuildEnquiry, onExploreCollection }) {
           <div className="lg:col-span-5 relative">
             <div className="relative w-full max-w-lg mx-auto">
               
-              {/* Primary Large Anchor: White Event Food Cart */}
+              {/* Primary Large Anchor: White Event Food Cart (Center) */}
               <motion.div
                 initial={{ opacity: 0, scale: 0.95 }}
                 animate={{ opacity: 1, scale: 1 }}
@@ -109,7 +109,7 @@ export default function RentalsHero({ onBuildEnquiry, onExploreCollection }) {
                 className="relative aspect-[4/5] bg-charcoal-900 border border-charcoal/20 shadow-2xl overflow-hidden group"
               >
                 <img
-                  src="/rentals/hero-generated.png"
+                  src="https://res.cloudinary.com/cqqkyt5x/image/upload/hero-generated"
                   alt="Ivory event cart styled with pastries, fresh lemonade and flowers in a sunlit courtyard"
                   width={1122}
                   height={1402}
@@ -126,7 +126,7 @@ export default function RentalsHero({ onBuildEnquiry, onExploreCollection }) {
                 </div>
               </motion.div>
 
-              {/* Offset Overlapping Card 1: Artisanal Popcorn / Sweet Station */}
+              {/* Offset Overlapping Card 1: Popcorn (Bottom Left) */}
               <motion.div
                 initial={{ opacity: 0, x: -20, y: 20 }}
                 animate={{ opacity: 1, x: 0, y: 0 }}
@@ -134,7 +134,7 @@ export default function RentalsHero({ onBuildEnquiry, onExploreCollection }) {
                 className="absolute -bottom-8 -left-6 sm:-left-10 w-44 sm:w-56 aspect-[4/3] bg-charcoal-900 border-2 border-warm-white shadow-2xl overflow-hidden hidden sm:block group"
               >
                 <img
-                  src="/rentals/popcorn-generated.png"
+                  src="https://res.cloudinary.com/cqqkyt5x/image/upload/popcorn-generated"
                   alt="Popcorn live station"
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
@@ -144,7 +144,7 @@ export default function RentalsHero({ onBuildEnquiry, onExploreCollection }) {
                 </div>
               </motion.div>
 
-              {/* Offset Overlapping Card 2: Hospitality / Gahwa Service */}
+              {/* Offset Overlapping Card 2: Ice Cream (Top Right) */}
               <motion.div
                 initial={{ opacity: 0, x: 20, y: -20 }}
                 animate={{ opacity: 1, x: 0, y: 0 }}
@@ -152,7 +152,7 @@ export default function RentalsHero({ onBuildEnquiry, onExploreCollection }) {
                 className="absolute -top-6 -right-4 sm:-right-8 w-40 sm:w-48 aspect-square bg-charcoal-900 border-2 border-warm-white shadow-2xl overflow-hidden hidden sm:block group"
               >
                 <img
-                  src="/rentals/ice-cream-generated.png"
+                  src="https://res.cloudinary.com/cqqkyt5x/image/upload/ice-cream-generated"
                   alt="Artisanal ice cream and dessert experience"
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />

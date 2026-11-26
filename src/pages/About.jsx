@@ -114,7 +114,7 @@ export default function About() {
               <div className="lg:col-span-5">
                 <div className="relative aspect-[4/5] overflow-hidden bg-charcoal shadow-2xl">
                   <img
-                    src="/home/philosophy1.png"
+                    src="https://res.cloudinary.com/cqqkyt5x/image/upload/Crafting_an_immersive_Dubai_experience"
                     alt="Confetti Planner - Bespoke Luxury Event Production in Dubai"
                     className="w-full h-full object-cover object-center filter brightness-[0.92]"
                     loading="eager"
@@ -202,7 +202,7 @@ export default function About() {
               <div className="lg:col-span-7">
                 <div className="relative aspect-[16/11] lg:aspect-[4/3] bg-charcoal overflow-hidden shadow-2xl border border-charcoal/10 group">
                   <img
-                    src="/home/service2.png"
+                    src="https://res.cloudinary.com/cqqkyt5x/image/upload/Crafting_the_Stand_Behind_the_Scenes"
                     alt="The pursuit of perfection at Confetti Planner"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out filter brightness-[0.94]"
                     loading="lazy"
@@ -238,7 +238,7 @@ export default function About() {
               {/* Wide Panoramic Canvas */}
               <div className="relative aspect-[16/8] sm:aspect-[21/9] bg-charcoal overflow-hidden shadow-2xl border border-charcoal/10 group mb-10 sm:mb-12">
                 <img
-                  src="/home/philosophy2.png"
+                  src="https://res.cloudinary.com/cqqkyt5x/image/upload/Show_control_amid_a_live_brand_world"
                   alt="A canvas of living brand worlds"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out filter brightness-[0.94]"
                   loading="lazy"
