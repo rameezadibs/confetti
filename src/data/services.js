@@ -11,7 +11,7 @@ export const servicesData = [
       "Interactive P1.9 LED Walls",
       "VIP Double-Deck Lounges"
     ],
-    image: "/home/service1.png",
+    image: "https://res.cloudinary.com/cqqkyt5x/image/upload/service1",
     imageAlt: "Confetti Planner - Bespoke Double-Deck Exhibition Stand Builders in Dubai & UAE",
     location: "Dubai & Abu Dhabi • UAE",
     stats: "2,400+ sqm Custom Builds"
@@ -28,7 +28,7 @@ export const servicesData = [
       "C-Suite Protocol & Show Calling",
       "Custom Banquet Architecture"
     ],
-    image: "/home/service2.png",
+    image: "https://res.cloudinary.com/cqqkyt5x/image/upload/service2",
     imageAlt: "Confetti Planner - High-End Corporate Gala and Black-Tie Awards Ceremony Production in Dubai, UAE",
     location: "Dubai & Abu Dhabi • UAE",
     stats: "Up to 1,500 VIP Guests"
@@ -45,7 +45,7 @@ export const servicesData = [
       "UAE Press & VIP Media Staging",
       "Interactive Product Walls"
     ],
-    image: "/home/service3.png",
+    image: "https://res.cloudinary.com/cqqkyt5x/image/upload/service3",
     imageAlt: "Confetti Planner - Cinematic Product Launch and VIP Reveal Staging in Dubai, UAE",
     location: "Dubai & Across UAE",
     stats: "Global PR & UAE Media Reach"
@@ -62,7 +62,7 @@ export const servicesData = [
       "Live Hybrid Broadcast & Streaming",
       "Executive Networking Lounges"
     ],
-    image: "/home/service4.png",
+    image: "https://res.cloudinary.com/cqqkyt5x/image/upload/service4",
     imageAlt: "Confetti Planner - Multi-Track International Corporate Conference and Global Leadership Summit Production in Dubai, UAE",
     location: "Dubai & Abu Dhabi • UAE",
     stats: "4,000+ Delegates Hosted"
@@ -79,7 +79,7 @@ export const servicesData = [
       "Interactive Projection & Soundscapes",
       "High-Footfall Turnkey Buildouts"
     ],
-    image: "/home/service5.png",
+    image: "https://res.cloudinary.com/cqqkyt5x/image/upload/service5",
     imageAlt: "Confetti Planner - Experiential Brand Activation and Pop-Up Pavilion Production in Dubai, UAE",
     location: "Dubai & UAE Flagship Locations",
     stats: "100k+ Direct UAE Engagements"

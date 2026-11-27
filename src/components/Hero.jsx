@@ -201,26 +201,27 @@ export default function Hero({ onStartProject }) {
 
           {/* Main Visual Display */}
           <div className="relative h-[380px] sm:h-[480px] lg:h-[540px] w-full overflow-hidden">
-            <AnimatePresence mode="wait">
-              <motion.div
-                key={activePillar.id}
-                initial={{ opacity: 0, scale: 1.03 }}
-                animate={{ opacity: 1, scale: 1 }}
-                exit={{ opacity: 0 }}
-                transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-                className="absolute inset-0"
-              >
-                <img
-                  src={activePillar.image}
-                  alt={activePillar.imageAlt}
-                  width="1600"
-                  height="900"
-                  loading="eager"
-                  className="w-full h-full object-cover object-center filter brightness-[0.88] contrast-[1.05]"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-charcoal-950 via-charcoal-950/40 to-transparent" />
-              </motion.div>
-            </AnimatePresence>
+            {HERO_PILLARS.map((pillar, idx) => {
+              const isActive = idx === activeIndex;
+              return (
+                <div
+                  key={pillar.id}
+                  className={`absolute inset-0 transition-opacity duration-700 ease-in-out ${
+                    isActive ? 'opacity-100 z-10 pointer-events-auto' : 'opacity-0 z-0 pointer-events-none'
+                  }`}
+                >
+                  <img
+                    src={pillar.image}
+                    alt={pillar.imageAlt}
+                    width="1600"
+                    height="900"
+                    loading="eager"
+                    className="w-full h-full object-cover object-center filter brightness-[0.88] contrast-[1.05]"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-charcoal-950 via-charcoal-950/40 to-transparent" />
+                </div>
+              );
+            })}
 
             {/* Bottom Caption Overlay */}
             <div className="absolute bottom-6 left-6 right-6 sm:bottom-8 sm:left-8 sm:right-8 z-10 flex flex-col sm:flex-row sm:items-end justify-between gap-6">
